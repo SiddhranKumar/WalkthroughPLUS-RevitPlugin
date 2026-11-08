@@ -34,7 +34,6 @@ Launch: Open your Revit project and find the Add-In tab.
 Walk: Click the button and follow the on-screen instructions.
 <br>
 ### ⚖️ License
-Licensed under the MIT License.
 Copyright (c) 2026 featherLITE / Siddhran Kumar
 
 ## Questions?
