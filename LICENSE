@@ -2,26 +2,36 @@ END USER LICENSE AGREEMENT (EULA) & PROPRIETARY LICENSE
 
 Copyright (c) 2026 Siddhran Kumar. All rights reserved.
 
-This software, including the installer, executable binaries, and associated digital 
-assets ("Software"), is proprietary and provided solely for evaluation and demonstration purposes.
+This software, including the installer, executable binaries, plugins, and associated 
+digital assets ("Software"), is proprietary and licensed, not sold, by Siddhran Kumar 
+("Licensor"). By installing or using the Software, you agree to the terms of this Agreement.
 
-1. RESTRICTIONS:
+1. LICENSE GRANT:
+Subject to your compliance with this Agreement and valid license activation (where 
+applicable), Licensor grants you a limited, non-exclusive, non-transferable, revocable 
+license to install and run the Software for internal commercial, educational, or evaluation 
+purposes on the number of machines or seats authorized by your license.
+
+2. RESTRICTIONS:
 You may not:
 - Reverse engineer, decompile, disassemble, unpack, or otherwise attempt to derive 
   the source code, underlying ideas, algorithms, or structure of the Software.
 - Copy, modify, adapt, translate, or create derivative works based upon the Software.
-- Distribute, sublicense, rent, lease, loan, sell, or commercially exploit the Software, 
-  in whole or in part, without prior explicit written authorization from the copyright owner.
-- Remove, alter, or obscure any proprietary notices, labels, or copyright marks on or within the Software.
+- Distribute, sublicense, rent, lease, loan, sell, or commercially host/exploit the 
+  Software, in whole or in part, without prior explicit written authorization from Licensor.
+- Share, bypass, or circumvent any license key, activation check, or seat-enforcement 
+  mechanism within the Software.
+- Remove, alter, or obscure any proprietary notices, labels, or copyright marks on or 
+  within the Software.
 
-2. RESERVATION OF RIGHTS:
-The copyright owner retains all rights, title, and interest in and to the Software, 
-including all intellectual property rights therein. No license or rights are granted 
-except as explicitly stated herein.
+3. RESERVATION OF RIGHTS:
+Licensor retains all rights, title, and interest in and to the Software, including all 
+intellectual property rights therein. No license or rights are granted except as explicitly 
+stated herein.
 
-3. DISCLAIMER OF WARRANTY:
+4. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY:
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, 
 INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR 
-PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY 
-CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE 
-SOFTWARE OR THE USE THEREOF.
+PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL LICENSOR BE LIABLE FOR ANY CLAIM, 
+DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR 
+THE USE THEREOF.
