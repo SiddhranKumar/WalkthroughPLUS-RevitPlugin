@@ -21,7 +21,7 @@ Fluid Interaction: You have the option to use the AirTouch (https://neural-lab.c
 
 Windows 10/11
 
-Autodesk Revit 2024.1 (Other v2024 versions likely to work, NOT TESTED)
+Autodesk Revit 2024-2027
 
 Input: Keyboard & Mouse and/or AirTouch Gesture Control (Toggle: K-key)
 <br>
@@ -34,7 +34,7 @@ Launch: Open your Revit project and find the Add-In tab.
 Walk: Click the button and follow the on-screen instructions.
 <br>
 ### ⚖️ License
-Copyright (c) 2026 featherLITE / Siddhran Kumar
+Copyright (c) 2026 Siddhran Kumar. Software provided as-is. Updates provided at developer's discretion. [View full License Terms here](https://github.com/SiddhranKumar/WalkthroughPLUS-RevitPlugin/blob/main/LICENSE)
 
 ## Questions?
 
