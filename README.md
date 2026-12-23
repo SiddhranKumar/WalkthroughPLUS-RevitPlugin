@@ -38,9 +38,9 @@ Launch: Open your Revit project and find the Add-In tab.
 
 Walk: Click the button, paste in your key, and follow the on-screen instructions.
 <br>
-### ✋ How to Use [AirTouch](https://neural-lab.com)
+### ✋ How to Use AirTouch
 
-Jump to **0:45** in the demo video below to see the instructions for setting up Airtouch:
+You must [purchase Airtouch](https://neural-lab.com) and install it seperately. Jump to **0:45** in the demo video below to see the instructions for setting up Airtouch:
 
 <a href="https://www.youtube.com/watch?v=bllzRJEKUpI&t=45s" target="_blank">
     <img src="https://img.youtube.com/vi/bllzRJEKUpI/maxresdefault.jpg" alt="Walkthrough Plus AirTouch Demo (0:45)">
