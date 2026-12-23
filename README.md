@@ -41,7 +41,7 @@ Launch: Open your Revit project and find the Add-In tab.
 Walk: Click the button, paste in your key, and follow the on-screen instructions.
 <br>
 
-### ⚖️ License
+### ⚖️ LEGAL
 Copyright (c) 2026 Siddhran Kumar. Software provided as-is. Updates provided at developer's discretion. [View full License Terms here](https://github.com/SiddhranKumar/WalkthroughPLUS-RevitPlugin/blob/main/LICENSE)
 
 ## Questions?
