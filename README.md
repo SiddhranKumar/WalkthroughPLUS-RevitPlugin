@@ -1,5 +1,10 @@
-# Walkthough PLUS - Revit Plugin
+# Walkthrough PLUS - Revit Plugin
 ### Real-Time Design Prototyping for Architects
+
+> [!IMPORTANT]
+> **You must purchase a license / get a free trial to use this plugin:**
+>
+> [![Get your license here](https://img.shields.io/badge/GET_YOUR_LICENSE_HERE-2d52df?style=for-the-badge)](https://siddhrankumar.github.io/WalkthroughPLUS-RevitPlugin/)
 
 <a href="https://www.youtube.com/watch?v=bllzRJEKUpI" target="_blank">
     <img src="https://img.youtube.com/vi/bllzRJEKUpI/maxresdefault.jpg" alt="Walkthrough Plus Video Demo">
@@ -7,7 +12,7 @@
 
 Walkthrough PLUS is a lightweight bridge for Revit 2024-2027 that allows architects to look at and through their designs from an actual interactive human perspective.
 
-While programs like Lumion are built for final high-end renderings, Walkthrough PLUS is built for the design process. It’s a fast, zero-configuration tool that let's you walk through your project like a pedestrian with the click of a button. 
+While programs like Lumion are built for final high-end renderings, Walkthrough PLUS is built for the design process. It’s a fast, zero-configuration tool that lets you walk through your project like a pedestrian with the click of a button. 
 <br>
 ### 💡 Why Walkthrough PLUS? 
 
@@ -27,12 +32,15 @@ Input: Keyboard & Mouse and/or AirTouch Gesture Control (Toggle: K-key)
 <br>
 ### 📦 How to Use
 
-Install: Run mysetup.exe.
+License: Get a license on the [Walkthrough PLUS Website](https://siddhrankumar.github.io/WalkthroughPLUS-RevitPlugin/).
+
+Install: Run setup.exe.
 
 Launch: Open your Revit project and find the Add-In tab.
 
-Walk: Click the button and follow the on-screen instructions.
+Walk: Click the button, paste in your key, and follow the on-screen instructions.
 <br>
+
 ### ⚖️ License
 Copyright (c) 2026 Siddhran Kumar. Software provided as-is. Updates provided at developer's discretion. [View full License Terms here](https://github.com/SiddhranKumar/WalkthroughPLUS-RevitPlugin/blob/main/LICENSE)
 
@@ -46,10 +54,4 @@ Here is a [slideshow](https://canva.link/5saehpwxk1fq7or) that covers the useful
 
 Here is a flyer as well:
 
-![WalkthroughPLUS Flyer](./resources/WKPlus_Flyer_V2.png)
-
-
-
-
-
-
+![WalkthroughPLUS Flyer](./resources/WKPlus_Flyer_V3.png)
