@@ -47,15 +47,15 @@
     }
 
     header {
-      padding: 56px 0 36px;
+      padding: 40px 0 36px;
     }
 
-    h1 {
-      font-size: 2.2rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      color: var(--heading);
-      margin-bottom: 10px;
+    .banner {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin-bottom: 18px;
+      border-radius: 8px;
     }
 
     .lead {
@@ -230,19 +230,6 @@
       margin-bottom: 24px;
     }
 
-    .flyer {
-      margin-top: 16px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      overflow: hidden;
-    }
-
-    .flyer img {
-      display: block;
-      width: 100%;
-      height: auto;
-    }
-
     footer {
       border-top: 1px solid var(--border);
       padding: 32px 0 48px;
@@ -264,7 +251,7 @@
 <body>
   <div class="container">
     <header>
-      <h1>Walkthrough PLUS</h1>
+      <img class="banner" src="./resources/WKPlus_Flyer_V3_CroppedHeader.png" alt="Walkthrough PLUS" />
       <p class="lead">
         A Revit 2024-2027 plugin that lets you walk through your design from a human perspective with one click. Built for checking spaces while you design instead of when you do the final renders.
       </p>
@@ -368,11 +355,8 @@
       <section id="more-info">
         <h2>More Information</h2>
         <p>
-          View the <a href="https://canva.link/5saehpwxk1fq7or" target="_blank" rel="noopener">overview slideshow</a> or the flyer below.
+          View the <a href="https://canva.link/5saehpwxk1fq7or" target="_blank" rel="noopener">overview slideshow</a>.
         </p>
-        <div class="flyer">
-          <img src="./resources/WKPlus_Flyer_V2.png" alt="Walkthrough PLUS Flyer" />
-        </div>
       </section>
     </main>
 
