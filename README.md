@@ -6,9 +6,7 @@
 >
 > [![Get your license key here](https://img.shields.io/badge/GET_YOUR_LICENSE_KEY_HERE-2d52df?style=for-the-badge)](https://siddhrankumar.github.io/WalkthroughPLUS-RevitPlugin/)
 
-<a href="https://www.youtube.com/watch?v=bllzRJEKUpI" target="_blank">
-    <img src="https://img.youtube.com/vi/bllzRJEKUpI/maxresdefault.jpg" alt="Walkthrough Plus Video Demo">
-</a>
+![Walkthrough PLUS Demo](./resources/WKPLUS_DemoGif_1_compressed.gif)
 
 Walkthrough PLUS is a lightweight bridge for Revit 2024-2027 that allows architects to look at and through their designs from an actual interactive human perspective.
 
@@ -39,6 +37,14 @@ Install: Run setup.exe.
 Launch: Open your Revit project and find the Add-In tab.
 
 Walk: Click the button, paste in your key, and follow the on-screen instructions.
+<br>
+### ✋ How to Use [AirTouch](https://neural-lab.com)
+
+Jump to **0:45** in the demo video below to see the instructions for setting up Airtouch:
+
+<a href="https://www.youtube.com/watch?v=bllzRJEKUpI&t=45s" target="_blank">
+    <img src="https://img.youtube.com/vi/bllzRJEKUpI/maxresdefault.jpg" alt="Walkthrough Plus AirTouch Demo (0:45)">
+</a>
 <br>
 
 ### ⚖️ LEGAL
