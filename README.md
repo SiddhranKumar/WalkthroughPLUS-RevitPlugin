@@ -2,9 +2,9 @@
 ### Real-Time Design Prototyping for Architects
 
 > [!IMPORTANT]
-> **You must purchase a license / get a free trial to use this plugin:**
+> **You must purchase a license key / get a free trial key to use this plugin:**
 >
-> [![Get your license here](https://img.shields.io/badge/GET_YOUR_LICENSE_HERE-2d52df?style=for-the-badge)](https://siddhrankumar.github.io/WalkthroughPLUS-RevitPlugin/)
+> [![Get your license key here](https://img.shields.io/badge/GET_YOUR_LICENSE_KEY_HERE-2d52df?style=for-the-badge)](https://siddhrankumar.github.io/WalkthroughPLUS-RevitPlugin/)
 
 <a href="https://www.youtube.com/watch?v=bllzRJEKUpI" target="_blank">
     <img src="https://img.youtube.com/vi/bllzRJEKUpI/maxresdefault.jpg" alt="Walkthrough Plus Video Demo">
@@ -32,7 +32,7 @@ Input: Keyboard & Mouse and/or AirTouch Gesture Control (Toggle: K-key)
 <br>
 ### 📦 How to Use
 
-License: Get a license on the [Walkthrough PLUS Website](https://siddhrankumar.github.io/WalkthroughPLUS-RevitPlugin/).
+Purchase/Trial: Get a license key on the [Walkthrough PLUS Website](https://siddhrankumar.github.io/WalkthroughPLUS-RevitPlugin/).
 
 Install: Run setup.exe.
 
