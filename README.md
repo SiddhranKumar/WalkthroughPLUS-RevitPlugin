@@ -32,15 +32,18 @@ Input: Keyboard & Mouse and/or AirTouch Gesture Control (Toggle: K-key)
 
 Purchase/Trial: Get a license key on the [Walkthrough PLUS Website](https://siddhrankumar.github.io/WalkthroughPLUS-RevitPlugin/).
 
-Install: Run setup.exe.
+Install: Run `setup.exe` (if Windows SmartScreen appears, click **More info → Run anyway**).
 
 Launch: Open your Revit project and find the Add-In tab.
 
 Walk: Click the button, paste in your key, and follow the on-screen instructions.
+
+> [!NOTE]
+> **SmartScreen warning:** Because the installer is not yet code-signed, Windows may display *"Windows protected your PC"* when running `setup.exe`. Click **More info → Run anyway** to continue installing.
 <br>
 ### ✋ How to Use AirTouch
 
-You must [purchase Airtouch](https://neural-lab.com) and install it seperately. Jump to **0:45** in the demo video below to see the instructions for setting up Airtouch:
+You must [purchase AirTouch](https://neural-lab.com) and install it separately. Jump to **0:45** in the demo video below to see the instructions for setting up AirTouch:
 
 <a href="https://www.youtube.com/watch?v=bllzRJEKUpI&t=45s" target="_blank">
     <img src="https://img.youtube.com/vi/bllzRJEKUpI/maxresdefault.jpg" alt="Walkthrough Plus AirTouch Demo (0:45)">
